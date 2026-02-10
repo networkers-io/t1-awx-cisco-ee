@@ -9,4 +9,4 @@ images:
     name: quay.io/ansible/awx-ee:latest
 additional_build_steps:
   prepend_base: |
-    RUN pip3 install --upgrade pyopenssl
+    RUN alternatives --set python3 /usr/bin/python3.11 || true
